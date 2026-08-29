@@ -103,7 +103,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
   padding: 88px 24px 64px;
 }
 .hero-text { flex: 1; min-width: 0; }
-.hero-photo { flex: 0 0 420px; max-width: 420px; }
+.hero-photo { flex: 0 0 320px; max-width: 320px; }
 .hero-photo img {
   width: 100%;
   aspect-ratio: 4 / 5;
@@ -130,7 +130,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
 .hero-affiliation {
   color: var(--color-text-muted);
   margin: 0 0 20px;
-  font-size: 0.84rem;
+  font-size: 0.92rem;
   white-space: nowrap;
 }
 .hero-summary {
@@ -458,7 +458,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
     text-align: left;
     padding-top: 48px;
   }
-  .hero-photo { flex: 0 0 auto; max-width: 360px; }
+  .hero-photo { flex: 0 0 auto; max-width: 260px; }
   .hero-text h1 { font-size: 2.1rem; }
   .hero-affiliation { white-space: normal; }
 
