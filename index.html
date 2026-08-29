@@ -22,8 +22,9 @@
     </button>
     <nav class="site-nav" id="siteNav">
       <a href="#about">About</a>
-      <a href="#research">Research</a>
       <a href="#cv">CV</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
@@ -39,17 +40,9 @@
       <h1>Jinyoung Oh <span class="hero-kr">오진영</span></h1>
       <p class="hero-affiliation">Dept. of Library &amp; Information Science, Yonsei University &middot; Samsung Securities</p>
       <p class="hero-summary">
-        I am a Ph.D. candidate in the Department of Library and Information
-        Science at Yonsei University (DataLab), a researcher at the
-        university's Center for Science and Technology Studies, and a Data
-        Analyst at Samsung Securities with close to a decade of experience
-        building enterprise BI systems and data portals in the financial
-        industry.
-        My research interests include data analytics, machine learning,
-        collaborative research, and bibliometrics &mdash; I am particularly
-        focused on leveraging computational approaches to examine scholarly
-        communication and uncover emerging patterns in scientific
-        collaboration.
+        Ph.D. candidate in the Department of Library and Information
+        Science at Yonsei University, and a Data Analyst at Samsung
+        Securities.
       </p>
       <div class="hero-links">
         <a class="btn btn-primary" href="assets/files/CV.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -63,11 +56,11 @@
       </ul>
     </div>
     <div class="hero-photo">
-      <img src="assets/img/profile_jy.jpeg" alt="Portrait of Jinyoung Oh">
+      <img src="assets/img/profile_image.png" alt="Portrait of Jinyoung Oh">
     </div>
   </section>
 
-  <section id="about" class="section container">
+  <section id="about" class="section container section-alt">
     <p class="eyebrow">About</p>
     <h2>Biography</h2>
     <div class="section-body">
@@ -100,25 +93,6 @@
         from Korea University, and was an exchange student at Binghamton
         University, State University of New York.
       </p>
-    </div>
-  </section>
-
-  <section id="research" class="section container section-alt">
-    <p class="eyebrow">Research</p>
-    <h2>Research Interests</h2>
-    <div class="research-grid">
-      <article class="research-card">
-        <h3>Bibliometrics &amp; Scholarly Communication</h3>
-        <p>Computational analysis of publication and citation data to examine how scholarly communication evolves across fields.</p>
-      </article>
-      <article class="research-card">
-        <h3>Collaborative Research Patterns</h3>
-        <p>Uncovering emerging patterns in scientific collaboration &mdash; co-authorship networks, cross-institutional and cross-disciplinary ties.</p>
-      </article>
-      <article class="research-card">
-        <h3>Data Analytics &amp; Machine Learning</h3>
-        <p>Applying data analytics and machine learning methods to large-scale bibliographic and organizational data.</p>
-      </article>
     </div>
   </section>
 
@@ -240,15 +214,101 @@
     <p class="cv-download"><a class="btn btn-outline" href="assets/files/CV.pdf" target="_blank" rel="noopener">Download Full CV (PDF)</a></p>
   </section>
 
+  <section id="research" class="section container section-alt">
+    <p class="eyebrow">Research</p>
+    <h2>Research Interests</h2>
+    <div class="research-grid">
+      <article class="research-card">
+        <h3>Science of Science</h3>
+        <p>Studying research itself through bibliometric and network methods &mdash; how scholarly communication, citation patterns, and collaboration structures evolve across fields.</p>
+      </article>
+      <article class="research-card">
+        <h3>Health Informatics</h3>
+        <p>Applying data science and NLP methods to health-related text and social media data to support risk detection and public health research.</p>
+      </article>
+      <article class="research-card">
+        <h3>Data Analytics &amp; Machine Learning</h3>
+        <p>Applying data analytics and machine learning methods to large-scale bibliographic and organizational data.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <p class="eyebrow">Projects</p>
+    <h2>Course Projects</h2>
+    <p class="section-intro">Selected research projects from Ph.D. coursework.</p>
+    <div class="project-grid">
+      <article class="project-card">
+        <h3>Reference Diversity and Journal Concentration in Changing Scholarly Discovery Environments</h3>
+        <p>
+          A cross-disciplinary OpenAlex analysis (CS, biomedical, social
+          science, humanities) examining how algorithmic and generative-AI
+          search tools have reshaped reference diversity (Shannon entropy)
+          and journal citation network centrality across three eras of
+          scholarly discovery, 2012&ndash;2025.
+        </p>
+        <ul class="project-tags">
+          <li>OpenAlex</li>
+          <li>Network Centrality</li>
+          <li>Shannon Entropy</li>
+          <li>Cross-Disciplinary Comparison</li>
+        </ul>
+      </article>
+      <article class="project-card">
+        <h3>Identifying High-Risk Suicidal Users on Reddit via Emotional Structure and Sociality Indices</h3>
+        <p>
+          Analyzed 266K posts and 849K comments from Reddit mental-health
+          communities using a fine-tuned RoBERTa emotion model (28-class
+          GoEmotions) to construct novel emotional-structure indices
+          (diversity, leading gap, polarity, bipolarity) alongside a
+          sociality index, then applied clustering and explainable AI to
+          identify high-risk users.
+        </p>
+        <ul class="project-tags">
+          <li>NLP</li>
+          <li>RoBERTa / GoEmotions</li>
+          <li>Clustering</li>
+          <li>Explainable AI</li>
+        </ul>
+      </article>
+      <article class="project-card">
+        <h3>Mapping the Rise of AI in Finance: A Bibliometric and Network Analysis</h3>
+        <p>
+          Analyzed close to 9,900 AI-in-finance papers from OpenAlex
+          (2015&ndash;2024) to trace topical trends, interdisciplinarity
+          (Shannon Diversity Index), and university&ndash;industry
+          collaboration networks using centrality analysis.
+        </p>
+        <ul class="project-tags">
+          <li>OpenAlex</li>
+          <li>Bibliometrics</li>
+          <li>Network Centrality</li>
+          <li>Shannon Diversity Index</li>
+        </ul>
+      </article>
+      <article class="project-card">
+        <h3>Does HR Investment Improve Public Library Performance? A Korea&ndash;U.S. Comparison</h3>
+        <p>
+          Built a five-year cross-national panel from Korea's national
+          library statistics and the U.S. IMLS Public Libraries Survey
+          (~29,000 library-years) to test, via mediation analysis, whether
+          HR investment improves service outcomes through librarian
+          workforce structure.
+        </p>
+        <ul class="project-tags">
+          <li>Panel Data</li>
+          <li>Mediation Analysis</li>
+          <li>Cross-National Comparison</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
   <section id="publications" class="section container section-alt">
     <p class="eyebrow">Publications</p>
     <h2>Selected Publications</h2>
     <p class="empty-state">
-      No publications yet &mdash; new work will be listed here as it becomes
-      available. In the meantime, see my research group's pages at the
-      <a href="https://datalab.yonsei.ac.kr/" target="_blank" rel="noopener">Yonsei DataLab</a>
-      and the
-      <a href="https://sci.yonsei.ac.kr/" target="_blank" rel="noopener">Center for Science and Technology Studies</a>.
+      No publications yet &mdash; new work will be listed here as it becomes available.
     </p>
   </section>
 
