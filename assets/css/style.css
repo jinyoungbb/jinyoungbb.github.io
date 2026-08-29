@@ -361,6 +361,27 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
 }
 .footer-inner .social-links a { font-size: 0.8rem; }
 
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translate(-50%, 12px);
+  background: var(--color-invert-bg);
+  color: var(--color-invert-text);
+  font-size: 0.85rem;
+  padding: 12px 20px;
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+  z-index: 100;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
   :root { --section-space: 64px; }
