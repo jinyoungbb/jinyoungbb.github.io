@@ -288,6 +288,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
 .pub-title a:hover { border-color: var(--color-text); }
 .pub-authors { margin: 0 0 4px; font-size: 0.92rem; }
 .pub-venue { margin: 0 0 8px; font-size: 0.88rem; color: var(--color-text-muted); font-style: italic; }
+.pub-journal { font-style: normal; }
 .pub-actions { margin: 0; font-size: 0.82rem; }
 .pub-actions a { color: var(--color-text-muted); }
 .pub-actions a:hover { color: var(--color-text); }
