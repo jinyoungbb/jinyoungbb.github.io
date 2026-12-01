@@ -289,8 +289,12 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
 .pub-authors { margin: 0 0 4px; font-size: 0.92rem; }
 .pub-venue { margin: 0 0 8px; font-size: 0.88rem; color: var(--color-text-muted); font-style: italic; }
 .pub-journal { font-style: normal; }
-.pub-title-en { font-family: var(--font-serif); margin-top: 18px; }
-.pub-actions { margin: 0; font-size: 0.82rem; }
+.pub-title-en { font-family: var(--font-serif); }
+.pub-block > * { margin: 0 0 2px; line-height: 1.5; }
+.pub-block > *:last-child { margin-bottom: 0; }
+.pub-block + .pub-block { margin-top: 18px; }
+.pub-block-ko, .pub-block-ko .pub-title { font-family: var(--font-sans); }
+.pub-actions { margin: 12px 0 0; font-size: 0.82rem; }
 .pub-actions a { color: var(--color-text-muted); }
 .pub-actions a:hover { color: var(--color-text); }
 
