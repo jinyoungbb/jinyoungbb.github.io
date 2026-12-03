@@ -171,6 +171,8 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
   color: var(--color-text-muted);
   border-bottom: 1px solid transparent;
 }
+.hero .social-links { flex-wrap: nowrap; gap: 8px 14px; }
+.hero .social-links a { white-space: nowrap; font-size: 0.82rem; }
 .social-links a:hover {
   color: var(--color-text);
   border-color: var(--color-text-muted);
@@ -460,6 +462,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; margin: 0 0 .5em;
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
   :root { --section-space: 64px; }
+  .hero .social-links { flex-wrap: wrap; }
 
   .nav-toggle { display: flex; }
   .site-nav {
